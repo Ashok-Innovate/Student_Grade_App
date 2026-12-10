@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+
+# Local Python environments
+.venv/
+venv/
+env/
+Include/
+Lib/
+Scripts/
+share/
+etc/
+pyvenv.cfg
+
+# Local student records and SQLite sidecar files
+*.db
+*.db-*
